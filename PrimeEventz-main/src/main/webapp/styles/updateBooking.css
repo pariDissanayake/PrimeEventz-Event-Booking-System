@@ -1,0 +1,155 @@
+@charset "UTF-8";
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling with Light Purple to Pink Gradient Overlay on Background Image */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: 
+        linear-gradient(
+            rgba(186, 85, 211, 0.4),  /* Light purple */
+            rgba(255, 105, 180, 0.4)  /* Pink */
+        ),
+        url('../images/p1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    padding: 40px 20px;
+    color: #fff; /* Optional: white text for better contrast */
+}
+
+/* Center Form Container with Glassmorphism Style */
+.center-form-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.2);  /* Semi-transparent white */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);  /* For Safari */
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    color: #2c3e50;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.centered-form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Title Styling */
+.form-title {
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Label Styling */
+label {
+    font-size: 16px;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+    margin-top: 12px;
+}
+
+/* Unified Input and Select Styling */
+input[type="text"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+textarea,
+select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    margin-bottom: 16px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.2); /* Glass effect */
+    color: #111;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.2);
+}
+
+/* Custom Dropdown Arrow Styling */
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg fill='gray' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 18px;
+    padding-right: 40px;
+}
+
+/* Options inside select */
+select option {
+    background-color: #fff;
+    color: #111;
+}
+
+/* Textarea Styling */
+textarea {
+    resize: vertical;
+}
+
+/* Services Checkbox */
+div input[type="checkbox"] {
+    margin: 5px 0;
+}
+
+/* Submit Button Styling */
+.submit-btn {
+    padding: 12px;
+    font-size: 18px;
+    background-color: #8d4d8e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background-color: #a30ea6;
+}
+
+/* Form Input Focus Effects */
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #ff66cc;
+    outline: none;
+}
+
+/* Disabled Input Styling */
+input[disabled] {
+    background-color: #e6e6e6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .center-form-container {
+        padding: 20px;
+    }
+
+    .form-title {
+        font-size: 24px;
+    }
+
+    label,
+    input[type="text"],
+    input[type="number"],
+    select,
+    textarea {
+        font-size: 14px;
+    }
+}

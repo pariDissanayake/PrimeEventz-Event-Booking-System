@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+
+     <servlet>
+     	<servlet-name>userServlet</servlet-name>
+     	<servlet-class>PrimeEventzPKG.userServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>userServlet</servlet-name>
+     	<url-pattern>/userServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name>userGetAllservlets</servlet-name>
+     	<servlet-class>PrimeEventzPKG.userGetAllservlets</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>userGetAllservlets</servlet-name>
+     	<url-pattern>/userGetAllservlets</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+    <servlet-name>equipmentCreateServlet</servlet-name>
+    <servlet-class>PrimeEventzPKG.equipmentCreateServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+    <servlet-name>equipmentCreateServlet</servlet-name>
+    <url-pattern>/equipmentCreateServlet</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+    <servlet-name>equipmentGetAllServlet</servlet-name>
+    <servlet-class>PrimeEventzPKG.equipmentGetAllServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+    <servlet-name>equipmentGetAllServlet</servlet-name>
+    <url-pattern>/equipmentGetAllServlet</url-pattern>
+	</servlet-mapping>
+     <servlet>
+    <servlet-name>equipmentUpdateServlet</servlet-name>
+    <servlet-class>PrimeEventzPKG.equipmentUpdateServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>equipmentUpdateServlet</servlet-name>
+    <url-pattern>/equipmentUpdateServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>equipmentDeleteServlet</servlet-name>
+    <servlet-class>PrimeEventzPKG.equipmentDeleteServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>equipmentDeleteServlet</servlet-name>
+    <url-pattern>/equipmentDeleteServlet</url-pattern>
+</servlet-mapping>
+     <servlet>
+    <servlet-name>equipmentDisplayUserServlet</servlet-name>
+    <servlet-class>PrimeEventzPKG.equipmentDisplayUserServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>equipmentDisplayUserServlet</servlet-name>
+    <url-pattern>/equipmentDisplayUserServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>InsertServlet </servlet-name>
+<servlet-class>PrimeEventzPKG.InsertServlet </servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>InsertServlet</servlet-name>
+<url-pattern>/InsertServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>GetAllServlet </servlet-name>
+<servlet-class>PrimeEventzPKG.GetAllServlet </servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>GetAllServlet</servlet-name>
+<url-pattern>/GetAllServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>UpdateServlet </servlet-name>
+<servlet-class>PrimeEventzPKG.UpdateServlet </servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>UpdateServlet</servlet-name>
+<url-pattern>/UpdateServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>DeleteServlet</servlet-name>
+<servlet-class>PrimeEventzPKG.DeleteServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>DeleteServlet</servlet-name>
+<url-pattern>/DeleteServlet</url-pattern>
+</servlet-mapping>
+     
+     
+     <servlet>
+<servlet-name>insertWeddingServlet</servlet-name>
+<servlet-class>PrimeEventzPKG.insertWeddingServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>insertWeddingServlet</servlet-name>
+<url-pattern>/insertWeddingServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>getallweddingServlet</servlet-name>
+<servlet-class>PrimeEventzPKG.getallweddingServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>getallweddingServlet</servlet-name>
+<url-pattern>/getallweddingServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>updateWeddingServlet</servlet-name>
+<servlet-class>PrimeEventzPKG.updateWeddingServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>updateWeddingServlet</servlet-name>
+<url-pattern>/updateWeddingServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>DeleteWeddingServlet</servlet-name>
+<servlet-class>PrimeEventzPKG.DeleteWeddingServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>DeleteWeddingServlet</servlet-name>
+<url-pattern>/DeleteWeddingServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>ReadWeddingsServlet</servlet-name>
+<servlet-class>PrimeEventzPKG.ReadWeddingsServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>ReadWeddingsServlet</servlet-name>
+<url-pattern>/ReadWeddingsServlet</url-pattern>
+</servlet-mapping>
+     
+     
+     <servlet>
+<servlet-name>serviceInsertservlet </servlet-name>
+<servlet-class>PrimeEventzPKG.serviceInsertservlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>serviceInsertservlet</servlet-name>
+<url-pattern>/serviceInsertservlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>servicegetallServlet </servlet-name>
+<servlet-class>PrimeEventzPKG.servicegetallServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>servicegetallServlet</servlet-name>
+<url-pattern>/servicegetallServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>serviceUpdateServlet </servlet-name>
+<servlet-class>PrimeEventzPKG.serviceUpdateServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>serviceUpdateServlet</servlet-name>
+<url-pattern>/serviceUpdateServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>deleteServiceproviders </servlet-name>
+<servlet-class>PrimeEventzPKG.deleteServiceproviders</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>deleteServiceproviders</servlet-name>
+<url-pattern>/deleteServiceproviders</url-pattern>
+</servlet-mapping>
+<servlet>
+<servlet-name>serviceLoginservlet </servlet-name>
+<servlet-class>PrimeEventzPKG.serviceLoginservlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>serviceLoginservlet</servlet-name>
+<url-pattern>/serviceLoginservlet</url-pattern>
+</servlet-mapping>
+     
+
+</web-app>

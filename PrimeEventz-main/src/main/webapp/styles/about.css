@@ -1,0 +1,82 @@
+@charset "UTF-8";
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Hero Section */
+.about-hero {
+    background: linear-gradient(to right, #bdae5f, #ffff80);
+    padding: 60px 20px;
+    text-align: center;
+    color: #3f2739;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+/* About Content */
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 30px;
+    animation: fadeInUp 1.2s ease-in-out;
+}
+
+.about-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.about-card:hover {
+    transform: scale(1.03);
+}
+
+.about-card h2 {
+    color: #804e69;
+    margin-bottom: 12px;
+}
+
+.about-card p,
+.about-card ul {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.about-card ul {
+    padding-left: 20px;
+}
+
+.about-card li {
+    margin-bottom: 8px;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,132 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Header styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #3f2739;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+header h2 {
+    font-size: 2rem;
+}
+
+header button {
+    background-color: #bdae5f;
+    color: #3f2739;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+header button:hover {
+    background-color: #ffff80;
+    transform: scale(1.05);
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    animation: fadeInUp 1.2s ease-in-out;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #804e69;
+    color: white;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+td {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+/* Image styling */
+td img {
+    width: 90px;
+    height: 90px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Action buttons */
+td a {
+    display: inline-block;
+    margin: 4px 6px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+td a[href*="Update"] {
+    background-color: #3498db;
+    color: white;
+}
+
+td a[href*="Update"]:hover {
+    background-color: #2980b9;
+    transform: scale(1.05);
+}
+
+td a[href*="Delete"] {
+    background-color: #e74c3c;
+    color: white;
+}
+
+td a[href*="Delete"]:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+}
+
+tr:hover {
+    background-color: #fef9f3;
+    transition: background 0.3s ease;
+}
+
+/* No equipment message */
+td[colspan="6"] {
+    font-style: italic;
+    color: #888;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}

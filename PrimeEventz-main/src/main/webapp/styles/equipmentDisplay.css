@@ -1,0 +1,129 @@
+@charset "UTF-8";
+@charset "UTF-8";
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+}
+
+/* Equipment Display Container */
+.equipment-display-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+/* Equipment Grid Styling */
+.equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* Equipment Card Styling */
+.equipment-card {
+    position: relative;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.equipment-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Equipment Image Styling */
+.equipment-img-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.equipment-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.equipment-card:hover .equipment-img {
+    transform: scale(1.1);
+}
+
+/* Equipment Info Styling */
+.equipment-info {
+    padding: 20px;
+}
+
+h3 {
+    font-size: 22px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 16px;
+    color: #7f8c8d;
+}
+
+/* Button Styling */
+.btn-container {
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.view-more-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.view-more-btn:hover {
+    background-color: #2980b9;
+}
+
+/* No Equipment Message */
+.no-equipment {
+    font-size: 18px;
+    color: #e74c3c;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .equipment-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .equipment-card {
+        transition: transform 0.4s ease;
+    }
+
+    .view-more-btn {
+        font-size: 14px;
+    }
+}

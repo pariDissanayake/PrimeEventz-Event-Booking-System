@@ -1,0 +1,110 @@
+@charset "UTF-8";
+@charset "UTF-8";
+/* Reset defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #3f2739, #0c060f), url('../images/standard-quality-control-concept-m.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation: fadeInBody 1s ease-in-out;
+}
+
+
+@keyframes fadeInBody {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.form-container {
+    background: rgba(12, 6, 15, 0.85);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    animation: bounceIn 0.8s ease forwards;
+    width: 400px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    60% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-size: 26px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #804e69;
+    border-radius: 10px;
+    background-color: #3f2739;
+    color: #ffffff;
+    transition: all 0.3s ease;
+    resize: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #895051;
+    outline: none;
+    transform: scale(1.03);
+}
+
+input[type="submit"] {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #804e69;
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #895051;
+    transform: scale(1.05);
+}
